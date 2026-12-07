@@ -1,12 +1,18 @@
 import { tmpdir } from 'node:os'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
 import webpack from 'webpack'
 
 import type { Stats, WebpackPluginInstance } from 'webpack'
 
+const __filename = fileURLToPath(import.meta.url)
+const __dirname = path.dirname(__filename)
+
 const compiler = (plugin: WebpackPluginInstance): Promise<Stats> => {
   const webpackCompiler = webpack({
-    entry: './tests/entry.js',
+    context: __dirname,
+    entry: './entry.js',
     mode: 'development',
     output: {
       path: tmpdir(),
