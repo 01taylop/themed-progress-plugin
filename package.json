@@ -1,6 +1,6 @@
 {
   "name": "themed-progress-plugin",
-  "description": "A Webpack plugin featuring emoji-themed progress bars for a fun and engaging build process.",
+  "description": "A webpack plugin featuring emoji-themed progress bars for a fun and engaging build process.",
   "version": "1.1.1",
   "repository": {
     "type": "git",
