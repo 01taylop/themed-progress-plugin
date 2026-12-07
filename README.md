@@ -4,7 +4,7 @@
 
 ![Node Versions Supported](https://img.shields.io/node/v/themed-progress-plugin?color=blue)
 
-A Webpack plugin featuring emoji-themed progress bars for a fun and engaging build process. Includes seasonal and date-based themes for a personalised development experience.
+A webpack plugin featuring emoji-themed progress bars for a fun and engaging build process. Includes seasonal and date-based themes for a personalised development experience.
 
 - [Motivation](#motivation)
 - [Example](#example)
@@ -44,7 +44,7 @@ yarn add -D themed-progress-plugin
 
 ### Configuration
 
-Configuring `ThemedProgressPlugin` is straightforward. After importing it, you simply need to add it to the plugins array in your Webpack configuration.
+Configuring `ThemedProgressPlugin` is straightforward. After importing it, you simply need to add it to the plugins array in your webpack configuration.
 
 For CommonJS:
 
