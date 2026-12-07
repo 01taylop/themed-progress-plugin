@@ -50,6 +50,9 @@ jobs:
       - name: Build
         run: yarn build
 
+      - name: Type check integration tests
+        run: yarn tsc --noEmit -p tests
+
       - name: Check package types
         run: yarn attw --pack .
 

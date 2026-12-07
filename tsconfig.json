@@ -5,7 +5,7 @@
     "module": "ESNext",
     "moduleResolution": "bundler",
     "noEmit": true,
-    "rootDir": "src",
+    "rootDir": "./",
     "skipLibCheck": true,
     "strict": true,
     "target": "ES2022",
